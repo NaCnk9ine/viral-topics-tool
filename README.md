@@ -20,15 +20,14 @@ topic did the work, not the channel's existing audience. Those are the topics wo
 ## Deploy on Streamlit Community Cloud
 
 1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-   This repo is private, so allow Streamlit access to private repositories when asked.
 2. **Create app** → pick this repository, branch `main`, main file `app.py`.
 3. Open **Advanced settings → Secrets** and paste:
    ```toml
    YOUTUBE_API_KEY = "your-key-here"
    # APP_PASSWORD = "optional-password"
    ```
-4. Deploy. Apps from a private repo are private by default; keep it that way or set
-   `APP_PASSWORD`, otherwise anyone with the link can spend your quota.
+4. Deploy. A public app runs on **your** API key, so anyone with the link spends your
+   quota. Set `APP_PASSWORD` in Secrets if you share the link widely.
 
 **Never paste the API key into `app.py` or any file in this repo.** It belongs only in
 Streamlit's Secrets box (or a local `.streamlit/secrets.toml`, which git ignores).
