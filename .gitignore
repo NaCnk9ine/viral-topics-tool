@@ -1,0 +1,9 @@
+# Never commit real keys
+.streamlit/secrets.toml
+.env
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
